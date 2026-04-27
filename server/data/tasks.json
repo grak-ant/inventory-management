@@ -1,0 +1,23 @@
+[
+  {
+    "id": "T-001",
+    "title": "Review Q2 inventory audit results",
+    "priority": "high",
+    "dueDate": "2026-04-30",
+    "status": "pending"
+  },
+  {
+    "id": "T-002",
+    "title": "Approve supplier contracts for circuit boards",
+    "priority": "medium",
+    "dueDate": "2026-05-05",
+    "status": "pending"
+  },
+  {
+    "id": "T-003",
+    "title": "Update warehouse B safety compliance docs",
+    "priority": "low",
+    "dueDate": "2026-05-12",
+    "status": "completed"
+  }
+]
